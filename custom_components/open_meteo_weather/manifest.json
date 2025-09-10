@@ -1,0 +1,12 @@
+{
+  "domain": "open_meteo_weather",
+  "name": "Open Meteo Weather",
+  "documentation": "https://open-meteo.com/",
+  "issue_tracker": "https://open-meteo.com/en/docs",
+  "version": "1.0.0",
+  "requirements": [],
+  "codeowners": ["@anyone"],
+  "iot_class": "cloud_polling",
+  "integration_type": "hub",
+  "config_flow": true
+}

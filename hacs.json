@@ -1,0 +1,7 @@
+{
+  "name": "Open Meteo Weather",
+  "render_readme": true,
+  "country": "KZ",
+  "homeassistant": "2024.6.0",
+  "hide_default_branch": false
+}

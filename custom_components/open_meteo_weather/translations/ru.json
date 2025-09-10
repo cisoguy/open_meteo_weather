@@ -1,0 +1,33 @@
+{
+  "title": "Open Meteo Weather",
+  "config": {
+    "step": {
+      "user": {
+        "title": "Настройка Open Meteo Weather",
+        "description": "Использовать системные координаты или задать вручную.",
+        "data": {
+          "name": "Имя интеграции",
+          "use_system_coords": "Использовать координаты системы",
+          "latitude": "Широта (если не системные)",
+          "longitude": "Долгота (если не системные)",
+          "forecast_mode": "Режим прогноза (hourly/daily/both)"
+        }
+      }
+    },
+    "error": {
+      "coords_required": "Укажите широту и долготу или включите системные координаты."
+    },
+    "abort": {}
+  },
+  "options": {
+    "step": {
+      "options": {
+        "title": "Опции Open Meteo Weather",
+        "data": {
+          "update_minutes": "Интервал обновления (минуты)",
+          "forecast_mode": "Режим прогноза (hourly/daily/both)"
+        }
+      }
+    }
+  }
+}
